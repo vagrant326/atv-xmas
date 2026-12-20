@@ -25,6 +25,14 @@ enum class Effect {
         override fun render(beat: Double, zones: Int, palette: List<Rgb>): List<Rgb> {
             val cycle = alternating(palette)
             val shift = floor(beat).toInt()
+            val sinceSwap = beat - shift
+            // A hard red-to-green swap of every zone at once blacked the whole Ambilight out for
+            // an instant on the TV, which no programme with gradual or partial changes did. So
+            // the swap is a blend short enough to still read as a flash.
+            if (sinceSwap < SWAP_BEATS && shift > 0) {
+                val t = sinceSwap / SWAP_BEATS
+                return List(zones) { cycle[(it + shift - 1) % cycle.size].mix(cycle[(it + shift) % cycle.size], t) }
+            }
             return List(zones) { cycle[(it + shift) % cycle.size] }
         }
     },
@@ -114,6 +122,7 @@ enum class Effect {
 
     private companion object {
         const val SEGMENT_BEATS = 16.0
+        const val SWAP_BEATS = 0.12
 
         /** A single colour alternates with darkness, otherwise it would have nothing to swap with. */
         fun alternating(palette: List<Rgb>) = if (palette.size == 1) palette + Rgb.OFF else palette

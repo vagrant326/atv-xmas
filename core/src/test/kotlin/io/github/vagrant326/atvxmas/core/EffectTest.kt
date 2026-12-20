@@ -23,6 +23,13 @@ class EffectTest {
     }
 
     @Test
+    fun `flash blends through the swap instead of jumping`() {
+        val midSwap = Effect.FLASH.render(1.03, 2, listOf(red, green))
+
+        assertEquals(listOf(red.mix(green, 0.25), green.mix(red, 0.25)), midSwap)
+    }
+
+    @Test
     fun `a single colour flashes against darkness`() {
         assertEquals(listOf(red, Rgb.OFF, red), Effect.FLASH.render(0.0, 3, listOf(red)))
     }
