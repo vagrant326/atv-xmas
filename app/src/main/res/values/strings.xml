@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="update_working" translatable="false">…</string>
+    <string name="update_percent" translatable="false">%1$d%%</string>
+    <string name="update_installing_headline" translatable="false">%1$d kB</string>
+
+    <string name="app_name">Xmas Lights</string>
+
+    <string name="main_version">Version %1$s</string>
+    <string name="main_section_lights">LIGHTS</string>
+    <string name="main_lights">Lights</string>
+    <string name="main_lights_on">On</string>
+    <string name="main_lights_off">Off</string>
+    <string name="main_effect">Programme</string>
+    <string name="main_palette">Colours</string>
+    <string name="main_speed">Tempo</string>
+    <string name="main_brightness">Brightness</string>
+    <string name="main_section_tv">TELEVISION</string>
+    <string name="main_pair">Pair with this TV</string>
+    <string name="main_restore">Restore my Ambilight settings</string>
+    <string name="main_section_updates">UPDATES</string>
+    <string name="main_check_updates">Check for updates</string>
+
+    <string name="status_starting">Saving your Ambilight settings and lighting up…</string>
+    <string name="status_running">Lit. You can leave the app, play music or switch the picture off. Turning the lights off puts your own Ambilight back.</string>
+    <string name="status_restoring">Putting your Ambilight settings back…</string>
+    <string name="status_failed">Stopped: %1$s</string>
+    <string name="status_idle">Off. Your own Ambilight is in charge.</string>
+    <string name="status_not_paired">not paired with the TV yet</string>
+
+    <string name="pairing_missing">Not paired yet. The TV wants a PIN once, then never again.</string>
+    <string name="pairing_done">Paired (%1$s).</string>
+    <string name="restore_pending">The last show ended without restoring. Restoring now.</string>
+    <string name="restore_never">Every show saves your settings first and restores them at the end. This button is for when that end never came.</string>
+    <string name="restore_ok">Last time your settings were restored and checked against the saved copy.</string>
+    <string name="restore_incomplete">Last restore did not fully match. Try again:\n%1$s</string>
+
+    <string name="effect_steady">Steady</string>
+    <string name="effect_steady_description">Alternating colours, standing still.</string>
+    <string name="effect_flash">Flash</string>
+    <string name="effect_flash_description">Neighbouring zones swap colours on every beat. The classic.</string>
+    <string name="effect_waves">Waves</string>
+    <string name="effect_waves_description">Brightness rolls around the frame.</string>
+    <string name="effect_sequential">Sequential</string>
+    <string name="effect_sequential_description">Colours switch on one group at a time, then off in the same order.</string>
+    <string name="effect_slow_glow">Slow glow</string>
+    <string name="effect_slow_glow_description">Each colour swells and fades in turn.</string>
+    <string name="effect_chase">Chase</string>
+    <string name="effect_chase_description">Lights run around the frame with a gap between them.</string>
+    <string name="effect_breathe">Breathe</string>
+    <string name="effect_breathe_description">Everything fades in and out together.</string>
+    <string name="effect_twinkle">Twinkle</string>
+    <string name="effect_twinkle_description">Every zone sparkles on its own rhythm.</string>
+    <string name="effect_crossfade">Crossfade</string>
+    <string name="effect_crossfade_description">Colours melt into each other instead of jumping.</string>
+    <string name="effect_rainbow">Rainbow</string>
+    <string name="effect_rainbow_description">The whole spectrum, slowly turning. Ignores the colour choice.</string>
+    <string name="effect_combination">Combination</string>
+    <string name="effect_combination_description">All of the above, one after another.</string>
+
+    <string name="palette_classic">Red and green</string>
+    <string name="palette_classic_gold">Red, green and gold</string>
+    <string name="palette_multicolour">Multicolour</string>
+    <string name="palette_warm_white">Warm white</string>
+    <string name="palette_frost">Frost</string>
+
+    <string name="speed_slow">Slow</string>
+    <string name="speed_normal">Normal</string>
+    <string name="speed_fast">Fast</string>
+
+    <string name="brightness_full">Full</string>
+    <string name="brightness_medium">Medium</string>
+    <string name="brightness_low">Low</string>
+
+    <string name="notification_channel">Lights</string>
+    <string name="notification_running">Lights on</string>
+    <string name="notification_restoring">Restoring your Ambilight settings</string>
+
+    <string name="pairing_title">PAIRING</string>
+    <string name="pairing_searching">Looking for the TV…</string>
+    <string name="pairing_no_api">The TV\'s control API did not answer on port 1926.</string>
+    <string name="pairing_enter_pin">Enter the PIN</string>
+    <string name="pairing_enter_pin_body">The TV is showing a four-digit PIN. Type it with the number keys.</string>
+    <string name="pairing_confirm">Pair</string>
+    <string name="pairing_checking">Checking…</string>
+    <string name="pairing_success">Paired</string>
+    <string name="pairing_success_body">That was the only time. The lights are ready.</string>
+    <string name="pairing_back">Back to the lights</string>
+    <string name="pairing_failed">Pairing failed</string>
+    <string name="pairing_retry">Try again</string>
+
+    <string name="update_name">Xmas Lights updates</string>
+    <string name="update_title">Updates</string>
+    <string name="update_subtitle">Xmas Lights installs from its GitHub releases.</string>
+    <string name="update_state_checking">CHECKING</string>
+    <string name="update_state_uptodate">UP TO DATE</string>
+    <string name="update_state_available">AVAILABLE</string>
+    <string name="update_state_none">NOTHING PUBLISHED</string>
+    <string name="update_state_failed">COULD NOT CHECK</string>
+    <string name="update_state_downloading">DOWNLOADING</string>
+    <string name="update_state_installing">INSTALLING</string>
+    <string name="update_state_done">DONE</string>
+    <string name="update_state_error">FAILED</string>
+    <string name="update_state_permission">PERMISSION NEEDED</string>
+    <string name="update_uptodate_body">Nothing newer has been released.</string>
+    <string name="update_none_headline">No releases</string>
+    <string name="update_none_body">This repository has no releases yet.</string>
+    <string name="update_failed_headline">Check failed</string>
+    <string name="update_available_body">Installed %1$s.</string>
+    <string name="update_download">Download and install</string>
+    <string name="update_check_again">Check again</string>
+    <string name="update_try_again">Try again</string>
+    <string name="update_busy">Working…</string>
+    <string name="update_downloading_failed">Download failed</string>
+    <string name="update_installing_body">Handing the file to the system installer.</string>
+    <string name="update_installed_headline">Installed</string>
+    <string name="update_installed_body">Android stops an app when it replaces it, so this screen will close and running lights stop. Your own Ambilight comes back by itself straight after.</string>
+    <string name="update_install_failed">Install failed</string>
+    <string name="update_install_status">status %1$d\n%2$s</string>
+    <string name="update_no_detail">no detail</string>
+    <string name="update_start_failed">Could not start the install</string>
+    <string name="update_no_dialog_headline">No confirmation dialog</string>
+    <string name="update_no_dialog_body">The system asked for confirmation but did not say what to show.</string>
+    <string name="update_dialog_failed">Could not open the dialog</string>
+    <string name="update_problem">PROBLEM</string>
+    <string name="update_permission_headline">Allow installing</string>
+    <string name="update_permission_body">Android needs your permission for this app to install packages.</string>
+    <string name="update_permission_open">Open the permission screen</string>
+    <string name="update_install">Install</string>
+    <string name="update_installed_label">INSTALLED</string>
+    <string name="update_privacy">Checked only when you press it. One request for the version, one for the file, nothing sent.</string>
+    <string name="update_back">BACK returns to the lights.</string>
+</resources>

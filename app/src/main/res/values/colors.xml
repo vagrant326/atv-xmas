@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="logo_plate">#08080B</color>
+    <color name="logo_wire">#3A4A3A</color>
+    <color name="logo_red">#FF3B30</color>
+    <color name="logo_green">#2BD96B</color>
+    <!-- The one colour the dev channel overrides, as in the keyboards. -->
+    <color name="logo_accent">#7FD1FF</color>
+</resources>

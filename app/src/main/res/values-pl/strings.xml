@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lampki</string>
+
+    <string name="main_version">Wersja %1$s</string>
+    <string name="main_section_lights">LAMPKI</string>
+    <string name="main_lights">Lampki</string>
+    <string name="main_lights_on">Świecą</string>
+    <string name="main_lights_off">Zgaszone</string>
+    <string name="main_effect">Program</string>
+    <string name="main_palette">Kolory</string>
+    <string name="main_speed">Tempo</string>
+    <string name="main_brightness">Jasność</string>
+    <string name="main_section_tv">TELEWIZOR</string>
+    <string name="main_pair">Sparuj z tym telewizorem</string>
+    <string name="main_restore">Przywróć moje ustawienia Ambilight</string>
+    <string name="main_section_updates">AKTUALIZACJE</string>
+    <string name="main_check_updates">Sprawdź aktualizacje</string>
+
+    <string name="status_starting">Zapisuję twoje ustawienia Ambilight i zapalam…</string>
+    <string name="status_running">Świecą. Możesz wyjść z aplikacji, puścić muzykę albo wyłączyć obraz. Zgaszenie lampek przywraca twój Ambilight.</string>
+    <string name="status_restoring">Przywracam twoje ustawienia Ambilight…</string>
+    <string name="status_failed">Zatrzymane: %1$s</string>
+    <string name="status_idle">Zgaszone. Rządzi twój własny Ambilight.</string>
+    <string name="status_not_paired">telewizor nie jest jeszcze sparowany</string>
+
+    <string name="pairing_missing">Jeszcze nie sparowane. Telewizor chce PIN-u raz i nigdy więcej.</string>
+    <string name="pairing_done">Sparowane (%1$s).</string>
+    <string name="restore_pending">Poprzedni pokaz skończył się bez przywrócenia ustawień. Przywracam.</string>
+    <string name="restore_never">Każdy pokaz najpierw zapisuje twoje ustawienia, a na koniec je przywraca. Ten przycisk jest na wypadek, gdyby koniec nie nadszedł.</string>
+    <string name="restore_ok">Ostatnio ustawienia wróciły i zgadzały się z zapisaną kopią.</string>
+    <string name="restore_incomplete">Ostatnie przywracanie nie zgodziło się w pełni. Spróbuj jeszcze raz:\n%1$s</string>
+
+    <string name="effect_steady">Stałe</string>
+    <string name="effect_steady_description">Kolory na przemian, bez ruchu.</string>
+    <string name="effect_flash">Miganie</string>
+    <string name="effect_flash_description">Sąsiednie strefy zamieniają się kolorami co takt. Klasyka.</string>
+    <string name="effect_waves">Fale</string>
+    <string name="effect_waves_description">Jasność przetacza się dookoła ramki.</string>
+    <string name="effect_sequential">Po kolei</string>
+    <string name="effect_sequential_description">Kolory zapalają się grupami, potem gasną w tej samej kolejności.</string>
+    <string name="effect_slow_glow">Powolne żarzenie</string>
+    <string name="effect_slow_glow_description">Każdy kolor po kolei rozjaśnia się i przygasa.</string>
+    <string name="effect_chase">Pościg</string>
+    <string name="effect_chase_description">Światełka biegną dookoła ramki z przerwą między sobą.</string>
+    <string name="effect_breathe">Oddech</string>
+    <string name="effect_breathe_description">Wszystko razem łagodnie rozjaśnia się i gaśnie.</string>
+    <string name="effect_twinkle">Migotanie</string>
+    <string name="effect_twinkle_description">Każda strefa iskrzy we własnym rytmie.</string>
+    <string name="effect_crossfade">Przenikanie</string>
+    <string name="effect_crossfade_description">Kolory przechodzą jeden w drugi zamiast przeskakiwać.</string>
+    <string name="effect_rainbow">Tęcza</string>
+    <string name="effect_rainbow_description">Całe widmo, powoli krążące. Wybór kolorów tu nie działa.</string>
+    <string name="effect_combination">Wszystko po kolei</string>
+    <string name="effect_combination_description">Wszystkie programy powyżej, jeden po drugim.</string>
+
+    <string name="palette_classic">Czerwony i zielony</string>
+    <string name="palette_classic_gold">Czerwony, zielony i złoty</string>
+    <string name="palette_multicolour">Kolorowe</string>
+    <string name="palette_warm_white">Ciepła biel</string>
+    <string name="palette_frost">Szron</string>
+
+    <string name="speed_slow">Wolno</string>
+    <string name="speed_normal">Normalnie</string>
+    <string name="speed_fast">Szybko</string>
+
+    <string name="brightness_full">Pełna</string>
+    <string name="brightness_medium">Średnia</string>
+    <string name="brightness_low">Niska</string>
+
+    <string name="notification_channel">Lampki</string>
+    <string name="notification_running">Lampki świecą</string>
+    <string name="notification_restoring">Przywracam ustawienia Ambilight</string>
+
+    <string name="pairing_title">PAROWANIE</string>
+    <string name="pairing_searching">Szukam telewizora…</string>
+    <string name="pairing_no_api">API sterowania telewizora nie odpowiedziało na porcie 1926.</string>
+    <string name="pairing_enter_pin">Wpisz PIN</string>
+    <string name="pairing_enter_pin_body">Telewizor pokazuje czterocyfrowy PIN. Wpisz go klawiszami numerycznymi.</string>
+    <string name="pairing_confirm">Paruj</string>
+    <string name="pairing_checking">Sprawdzam…</string>
+    <string name="pairing_success">Sparowane</string>
+    <string name="pairing_success_body">To był pierwszy i ostatni raz. Lampki są gotowe.</string>
+    <string name="pairing_back">Wróć do lampek</string>
+    <string name="pairing_failed">Parowanie nie wyszło</string>
+    <string name="pairing_retry">Spróbuj ponownie</string>
+
+    <string name="update_name">Aktualizacje Lampek</string>
+    <string name="update_title">Aktualizacje</string>
+    <string name="update_subtitle">Lampki instalują się ze swoich wydań na GitHubie.</string>
+    <string name="update_state_checking">SPRAWDZAM</string>
+    <string name="update_state_uptodate">AKTUALNA</string>
+    <string name="update_state_available">DOSTĘPNA</string>
+    <string name="update_state_none">BRAK WYDAŃ</string>
+    <string name="update_state_failed">NIE UDAŁO SIĘ SPRAWDZIĆ</string>
+    <string name="update_state_downloading">POBIERAM</string>
+    <string name="update_state_installing">INSTALUJĘ</string>
+    <string name="update_state_done">GOTOWE</string>
+    <string name="update_state_error">BŁĄD</string>
+    <string name="update_state_permission">POTRZEBNE UPRAWNIENIE</string>
+    <string name="update_uptodate_body">Nie wydano nic nowszego.</string>
+    <string name="update_none_headline">Brak wydań</string>
+    <string name="update_none_body">To repozytorium nie ma jeszcze żadnych wydań.</string>
+    <string name="update_failed_headline">Sprawdzanie nie udało się</string>
+    <string name="update_available_body">Zainstalowana %1$s.</string>
+    <string name="update_download">Pobierz i zainstaluj</string>
+    <string name="update_check_again">Sprawdź ponownie</string>
+    <string name="update_try_again">Spróbuj ponownie</string>
+    <string name="update_busy">Pracuję…</string>
+    <string name="update_downloading_failed">Pobieranie nie udało się</string>
+    <string name="update_installing_body">Przekazuję plik systemowemu instalatorowi.</string>
+    <string name="update_installed_headline">Zainstalowano</string>
+    <string name="update_installed_body">Android zatrzymuje aplikację, gdy podmienia jej pliki, więc ten ekran się zamknie, a świecące lampki zgasną. Twój Ambilight wróci sam zaraz potem.</string>
+    <string name="update_install_failed">Instalacja nie udała się</string>
+    <string name="update_install_status">status %1$d\n%2$s</string>
+    <string name="update_no_detail">brak szczegółów</string>
+    <string name="update_start_failed">Nie udało się rozpocząć instalacji</string>
+    <string name="update_no_dialog_headline">Brak okna potwierdzenia</string>
+    <string name="update_no_dialog_body">System poprosił o potwierdzenie, ale nie podał, co pokazać.</string>
+    <string name="update_dialog_failed">Nie udało się otworzyć okna</string>
+    <string name="update_problem">PROBLEM</string>
+    <string name="update_permission_headline">Zezwól na instalowanie</string>
+    <string name="update_permission_body">Android potrzebuje twojej zgody, żeby ta aplikacja mogła instalować pakiety.</string>
+    <string name="update_permission_open">Otwórz ekran uprawnienia</string>
+    <string name="update_install">Zainstaluj</string>
+    <string name="update_installed_label">ZAINSTALOWANA</string>
+    <string name="update_privacy">Sprawdzane tylko po naciśnięciu. Jedno zapytanie o wersję, jedno o plik, nic nie jest wysyłane.</string>
+    <string name="update_back">BACK wraca do lampek.</string>
+</resources>
