@@ -121,11 +121,15 @@ class LightsService : Service() {
                 beat += (now - lastTick) / 1000.0 * preferences.speed.beatsPerSecond
                 lastTick = now
                 try {
-                    // Manual mode falls back to the TV's own on source changes and screensavers.
+                    // Manual mode falls back to the TV's own on source changes and screensavers, so
+                    // it is checked and reasserted. Only reasserted when lost: posting it while
+                    // already manual is a suspect for the brief blackout seen on the TV.
                     if (now - lastModeAssert > MODE_ASSERT_MS) {
-                        tv.post("ambilight/mode", """{"current":"manual"}""")
+                        if (JSONObject(tv.get("ambilight/mode")).optString("current") != "manual") {
+                            tv.post("ambilight/mode", """{"current":"manual"}""")
+                            lastFrame = null
+                        }
                         lastModeAssert = now
-                        lastFrame = null
                     }
                     val factor = preferences.brightness.factor
                     val colours = preferences.effect.render(beat, topology.zoneCount, preferences.palette.colours)
