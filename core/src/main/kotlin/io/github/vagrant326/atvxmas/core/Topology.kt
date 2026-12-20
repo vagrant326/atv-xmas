@@ -4,8 +4,10 @@ package io.github.vagrant326.atvxmas.core
  * Zone counts per side as `GET /6/ambilight/topology` reports them. These are zones, not LEDs:
  * the 55OLED856 has 19 of them in total.
  *
- * Zones are numbered continuously around the frame — left, top, right, bottom — so that an
- * alternating pattern does not restart at every corner.
+ * Effects see the zones as one clockwise ring — left, top, right, bottom — so a pattern runs
+ * round the corners instead of jumping. The API numbers the bottom from the left, which is
+ * against that ring, so the bottom is written out reversed; the other three sides already run
+ * clockwise, as seen on the TV.
  */
 data class Topology(val left: Int, val top: Int, val right: Int, val bottom: Int) {
 
@@ -30,8 +32,10 @@ data class Topology(val left: Int, val top: Int, val right: Int, val bottom: Int
             }
             firstSide = false
             body.append('"').append(side).append("\":{")
+            val ring = colours.subList(index, index + count).let { if (side == "bottom") it.reversed() else it }
+            index += count
             for (zone in 0 until count) {
-                val c = colours[index++]
+                val c = ring[zone]
                 if (zone > 0) {
                     body.append(',')
                 }
