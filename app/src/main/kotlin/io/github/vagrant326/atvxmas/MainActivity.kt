@@ -103,16 +103,6 @@ class MainActivity : Activity() {
             }
         )
 
-        // The experiment lives in the dev source set only, so production has no such class.
-        if (BuildConfig.FLAVOR == "dev") {
-            content.addView(sectionLabel("EKSPERYMENTY (DEV)"))
-            content.addView(
-                navigationRow("Mikrofon pilota i KITT") {
-                    startActivity(Intent().setClassName(this, "io.github.vagrant326.atvxmas.MicTestActivity"))
-                }
-            )
-        }
-
         setContentView(
             ScrollView(this).apply {
                 setBackgroundColor(BACKGROUND)
